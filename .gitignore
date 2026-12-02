@@ -1,3 +1,6 @@
 /Data/
+/output/
+/results/
+/benchmarks/
 __pycache__/
 .ipynb_checkpoints/

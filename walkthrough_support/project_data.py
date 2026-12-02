@@ -11,7 +11,7 @@ from urllib.parse import urlencode
 from urllib.request import urlopen
 
 
-DATA_DIR = Path(__file__).resolve().parent / "Data"
+DATA_DIR = Path(__file__).resolve().parents[1] / "Data"
 # Google Drive folder IDs and the number of variants in each published dataset.
 DATASETS = {
     "Captures": ("1nALNbhAVtlOqap-qTNNkZUP-lo6PxLwu", 20),

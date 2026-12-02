@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vessel-register"
+version = "0.1.0"
+description = "Rigid rotation and translation registration of grayscale microscope images"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.24",
+    "scipy>=1.10",
+    "tifffile>=2023.1",
+    "numba>=0.58",
+    "opencv-python-headless>=4.9",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+notebook = ["matplotlib", "pandas", "ipython", "ipykernel"]
+sift = []  # Compatibility with existing install commands.
+
+[project.scripts]
+vessel-register = "vessel_register.cli:main"
+
+[tool.setuptools]
+packages = ["vessel_register"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
